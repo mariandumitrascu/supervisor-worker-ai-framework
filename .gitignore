@@ -16,3 +16,6 @@ Thumbs.db
 # Local customizations (if any)
 .local/
 
+# Local command history scratchpad
+_cmd-hist.sh
+
