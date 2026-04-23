@@ -107,7 +107,7 @@ Open your AI IDE (Cursor, Windsurf, etc.) and ask your AI assistant:
 
 ```
 Initialize the supervisor-worker AI framework from:
-https://github.com/PREDICTif/supervisor-worker-ai-framework
+https://github.com/mariandumitrascu/supervisor-worker-ai-framework
 
 Create the framework in ./docs/SUPERVISOR/ folder.
 ```

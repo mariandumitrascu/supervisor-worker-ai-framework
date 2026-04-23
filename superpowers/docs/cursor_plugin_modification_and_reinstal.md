@@ -10,7 +10,7 @@ which is a plugin for cloud or cursor.
 
 Please become familliar with it because I have some questions.
 
-If I make some local changes to this plugin, for example i bring some features from my Supervisor project (https://github.com/PREDICTif/supervisor-worker-ai-framework ) how would I re-install the modified version?
+If I make some local changes to this plugin, for example i bring some features from my Supervisor project (https://github.com/mariandumitrascu/supervisor-worker-ai-framework ) how would I re-install the modified version?
 
 ---
 
@@ -89,7 +89,7 @@ Would you like me to help you create a new skill based on the Supervisor-Worker 
 Can you give me some idea of how can i incorporate Supervisor into Superpower, or how can I bring Superpowers into Supervisor. I like with supervisor that is easy to install I just copy paste:
 "
 Initialize the supervisor-worker AI framework from:
-https://github.com/PREDICTif/supervisor-worker-ai-framework
+https://github.com/mariandumitrascu/supervisor-worker-ai-framework
 
 Create the framework in ./docs/SUPERVISOR/ folder.
 "
@@ -104,7 +104,7 @@ I’ve confirmed Superpowers is basically a skill-pack plus a session-start boot
 
 The repo confirms Superpowers is mostly a skill loader plus a startup hook, so adding Supervisor on the Superpowers side would mainly mean adding new skills, commands, and maybe a small scaffold step rather than rewriting core behavior.
 
-After looking at `.cursor-plugin/plugin.json` and `hooks/session-start`, I’d treat [Superpowers](https://github.com/obra/superpowers) and [supervisor-worker-ai-framework](https://github.com/PREDICTif/supervisor-worker-ai-framework) as two different layers:
+After looking at `.cursor-plugin/plugin.json` and `hooks/session-start`, I’d treat [Superpowers](https://github.com/obra/superpowers) and [supervisor-worker-ai-framework](https://github.com/mariandumitrascu/supervisor-worker-ai-framework) as two different layers:
 
 - `Superpowers` = global reusable process engine: skills, startup bootstrap, workflow discipline.
 - `Supervisor` = project-local operating system: roles, handoff docs, delegation tracker, current status.
@@ -158,7 +158,7 @@ So the user experience becomes:
 
 ```text
 Initialize the supervisor-worker AI framework from:
-https://github.com/PREDICTif/supervisor-worker-ai-framework
+https://github.com/mariandumitrascu/supervisor-worker-ai-framework
 
 Create the framework in ./docs/SUPERVISOR/ folder.
 
@@ -175,7 +175,7 @@ If you want, I can next sketch the exact file layout for this hybrid: which `ski
 **User**
 
 Can I add supepowers to Supervisor, and when I say "Initialize the supervisor-worker AI framework from:
-https://github.com/PREDICTif/supervisor-worker-ai-framework". it will also install superpowers from a repo subfolder, for the respective project that I am working on?
+https://github.com/mariandumitrascu/supervisor-worker-ai-framework". it will also install superpowers from a repo subfolder, for the respective project that I am working on?
 
 ---
 
@@ -222,13 +222,13 @@ your init prompt could create a symlink from that vendored copy into `~/.cursor/
 ## Best architecture
 
 ### Option A: Best overall
-Fork [Superpowers](https://github.com/obra/superpowers) into your own repo, add your Supervisor-oriented changes there, install that fork once, and let [Supervisor](https://github.com/PREDICTif/supervisor-worker-ai-framework) remain the easy per-project initializer.
+Fork [Superpowers](https://github.com/obra/superpowers) into your own repo, add your Supervisor-oriented changes there, install that fork once, and let [Supervisor](https://github.com/mariandumitrascu/supervisor-worker-ai-framework) remain the easy per-project initializer.
 
 Then your prompt stays simple:
 
 ```text
 Initialize the supervisor-worker AI framework from:
-https://github.com/PREDICTif/supervisor-worker-ai-framework
+https://github.com/mariandumitrascu/supervisor-worker-ai-framework
 
 Create the framework in ./docs/SUPERVISOR/ folder.
 

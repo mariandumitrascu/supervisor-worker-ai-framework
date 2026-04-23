@@ -8,6 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+- **April 23, 2026**: Repository home updated from the PREDICTif organization to [mariandumitrascu/supervisor-worker-ai-framework](https://github.com/mariandumitrascu/supervisor-worker-ai-framework) — all documented clone and reference URLs now point to the new location (`README.md`, `superpowers/docs/cursor_plugin_modification_and_reinstal.md`).
+
 ### Added
 - **April 15, 2026**: Empty folder project type scaffolding
   - When initializing the framework in an empty project folder, the AI now asks the user to choose a project type before proceeding
